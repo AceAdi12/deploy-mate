@@ -75,8 +75,8 @@ Install the following before running the project:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DeployMate.git
-cd DeployMate
+git clone https://github.com/AceAdi12/deploy-mate.git
+cd deploy-mate
 ```
 
 ### Step 2: Frontend Setup
