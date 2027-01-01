@@ -1,16 +1,71 @@
-# React + Vite
+# DeployMate Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+DeployMate is a frontend prototype for a DevOps monitoring and troubleshooting workspace. It brings deployment status, service health, and incident review into one responsive interface. The screens currently use sample data; backend services are not connected.
 
-Currently, two official plugins are available:
+## Implemented features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive Home page with a mobile navigation menu, hero section, feature cards, and footer.
+- Dashboard page with sample service health metrics and recent activity.
+- Deployments page with sample deployment rows, search, status and environment filters, and pagination. Creating or opening deployment details shows a backend-coming-soon notice.
+- AI Assistant page where sample incidents can fill the form and a local placeholder response is shown. It does not call an AI service.
+- Login page with email and password fields and Google sign-in artwork. Authentication and account recovery are not connected.
 
-## React Compiler
+## Technology
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- React Router
 
-## Expanding the Oxlint configuration
+## Project structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+FRONTEND/
+├── public/                 # Logo and sign-in image assets
+├── src/
+│   ├── assets/             # Frontend assets
+│   ├── components/         # Navbar, Hero, FeatureCard, Footer
+│   ├── pages/              # Home, Dashboard, Deployments, Assistant, Login
+│   ├── App.jsx             # Routes and shared page layout
+│   ├── App.css
+│   ├── index.css           # Global and responsive styles
+│   └── main.jsx            # React entry point
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Prerequisites
+
+- Node.js 20.19+ or 22.12+
+- npm
+
+## Install and run locally
+
+Open a terminal in the `FRONTEND` directory, then run:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite, usually `http://localhost:5173`.
+
+Useful commands:
+
+```bash
+npm run build   # Create a production build in dist/
+npm run lint    # Run Oxlint
+npm run preview # Preview the production build locally
+```
+
+## Frontend routes
+
+| Page | Path |
+| --- | --- |
+| Home | `/` |
+| Dashboard | `/dashboard` |
+| Deployments | `/deployments` |
+| AI Assistant | `/ai-assistant` |
+| Login | `/login` |
